@@ -24,6 +24,21 @@ st.markdown('''
             Ariwibowo, SKom, MKom](https://sistem-informasi.fti.trisakti.ac.id/profil/dosen/)
             ''')
 
+st.write('# Semester Gasal 2026/2027')
+st.write('Group names are sorted by alphabetical order.')
+st.write('## Kelas BSW-4.3')
+- [Chaubella](https://chaubella-02.streamlit.app/)
+- [Cicak Salto](https://cicak-salto-01.streamlit.app/)
+- [Kelompok5](https://data-kurs-dan-emas.streamlit.app/)
+- [Ourspace](https://ourspace-wwhucrvctmblctdjd7ewbt.streamlit.app/)
+- [Sey-Sapi](https://indonesia-economic-landscape.streamlit.app/)
+
+st.write('## Kelas ALR-5.4')
+
+st.write('## Kelas KKA-6.3')
+
+
+
 st.write('# Semester Gasal 2025/2026')
 st.write('Group names are sorted by alphabetical order.')
 st.write('## Kelas Beasiswa-4.3')
