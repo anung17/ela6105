@@ -27,11 +27,13 @@ st.markdown('''
 st.write('# Semester Gasal 2026/2027')
 st.write('Group names are sorted by alphabetical order.')
 st.write('## Kelas BSW-4.3')
+st.markdown('''
 - [Chaubella](https://chaubella-02.streamlit.app/)
 - [Cicak Salto](https://cicak-salto-01.streamlit.app/)
 - [Kelompok5](https://data-kurs-dan-emas.streamlit.app/)
 - [Ourspace](https://ourspace-wwhucrvctmblctdjd7ewbt.streamlit.app/)
 - [Sey-Sapi](https://indonesia-economic-landscape.streamlit.app/)
+''')
 
 st.write('## Kelas ALR-5.4')
 
