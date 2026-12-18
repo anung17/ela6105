@@ -36,6 +36,16 @@ st.markdown('''
 ''')
 
 st.write('## Kelas ALR-5.4')
+Urut berdasarkan _first come first present_:
+st.markdown('''
+1. [Kelompok-E](https://ahliekonomi.streamlit.app/page3)
+2. [Kelompok-C](https://kelompok-c.streamlit.app/)
+3. [Kelompok-D](https://share.streamlit.io/)
+4. [Kelompok-B](https://kelompok-b.streamlit.app/)
+5. [Kelompok-F](https://share.streamlit.io/)
+6. [Kelompok-A](https://share.streamlit.io/)
+7. [Kelompok-F](https://share.streamlit.io/)
+''')
 
 st.write('## Kelas KKA-6.3')
 
