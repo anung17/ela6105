@@ -36,7 +36,7 @@ st.markdown('''
 ''')
 
 st.write('## Kelas ALR-5.4')
-Urut berdasarkan _first come first present_:
+st.write('Urut berdasarkan _first come first present_:')
 st.markdown('''
 1. [Kelompok-E](https://ahliekonomi.streamlit.app/page3)
 2. [Kelompok-C](https://kelompok-c.streamlit.app/)
