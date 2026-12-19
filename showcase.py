@@ -38,6 +38,9 @@ st.markdown('''
 st.write('## Kelas ALR-5.4')
 
 st.write('## Kelas KKA-6.3')
+st.markdown('''
+- [1 Big Data Kuy](https://big-data-kuy.streamlit.app/)
+''')
 
 
 
